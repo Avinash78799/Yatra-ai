@@ -1,0 +1,16 @@
+{
+  "name": "YatraAI - Discover India's Hidden Treasures",
+  "short_name": "YatraAI",
+  "description": "AI-powered tourism guide to discover India's most beautiful destinations",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8F0",
+  "theme_color": "#FF8C42",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

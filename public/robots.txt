@@ -1,0 +1,5 @@
+# robots.txt configuration for YatraAI
+User-agent: *
+Allow: /
+
+Sitemap: https://yatraai.netlify.app/sitemap.xml
